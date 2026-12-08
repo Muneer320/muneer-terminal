@@ -1,0 +1,714 @@
+{
+  "name": "Muneer Alam",
+  "handle": "Muneer320",
+  "snapshot": "2026-12-09",
+  "headline": "Curiosity, made runnable.",
+  "intro": "I like figuring out why things work, why they break, and what would make them better. That curiosity usually turns into software: useful tools, backend systems, and small fixes in shared foundations.",
+  "education": [
+    "Scaler School of Technology / Computer Science / Class of 2029",
+    "BITS Pilani / B.Sc. Computer Science"
+  ],
+  "approach": [
+    "Make the bug explain itself before asking it to leave.",
+    "A predictable core leaves room for interesting ideas around it.",
+    "Build it. Use it. Notice what is awkward. Repeat.",
+    "Keep learning things that are interesting, even before they have a practical use."
+  ],
+  "now": [
+    "Maintaining Klicky and safedump.",
+    "Selected as a Project Admin for Klicky in Elite Coders Winter of Code 2027."
+  ],
+  "interests": {
+    "summary": "A book to disappear into, rain in the background, and usually more thoughts than fit in a short note.",
+    "details": {
+      "Reading": "Harry Potter, a different world for a while, and the pleasure of getting lost in a story.",
+      "Rain": "Good company for a book, a long thought, or an evening with no particular plan.",
+      "Writing": "Some thoughts need a paragraph. Others apparently need an entire journal.",
+      "Play": "Chess for the next move. Minecraft for the next thing to build.",
+      "Curiosity": "Chemistry has its own charm. So does taking a small piece of code and finding a better way to write it."
+    }
+  },
+  "links": {
+    "website": "https://muneer320.tech",
+    "github": "https://github.com/Muneer320",
+    "linkedin": "https://www.linkedin.com/in/muneer320",
+    "email": "mailto:muneer.alam320@gmail.com",
+    "resume": "https://muneer320.tech/resume/",
+    "opensource": "https://muneer320.tech/opensource/"
+  },
+  "stack": {
+    "Languages": [
+      "Python",
+      "Rust",
+      "Go",
+      "TypeScript",
+      "JavaScript"
+    ],
+    "Data": [
+      "PostgreSQL",
+      "MongoDB"
+    ],
+    "Tools": [
+      "Git",
+      "Docker"
+    ],
+    "Focus": [
+      "Backend systems",
+      "Developer tooling",
+      "Cross-platform desktop software",
+      "Open-source maintenance"
+    ]
+  },
+  "projects": [
+    {
+      "id": "klicky",
+      "name": "Klicky",
+      "description": "Mechanical and custom keyboard sounds for Linux, macOS and Windows 11.",
+      "status": "Released",
+      "stack": [
+        "Rust"
+      ],
+      "repo": "https://github.com/Muneer320/klicky",
+      "links": {
+        "Install": "https://klicky.muneer320.tech/#install"
+      }
+    },
+    {
+      "id": "safedump",
+      "name": "safedump",
+      "description": "Capture Python crash context and inspect local reports with privacy controls.",
+      "status": "PyPI",
+      "stack": [
+        "Python"
+      ],
+      "repo": "https://github.com/Muneer320/safedump",
+      "links": {
+        "Usage": "https://github.com/Muneer320/safedump#capture-your-first-report",
+        "PyPI": "https://pypi.org/project/safedump/"
+      }
+    },
+    {
+      "id": "codelines",
+      "name": "codelines",
+      "description": "Count source code while respecting ignore rules.",
+      "status": "PyPI",
+      "stack": [
+        "Python"
+      ],
+      "repo": "https://github.com/Muneer320/codelines",
+      "links": {
+        "PyPI": "https://pypi.org/project/codelines/"
+      }
+    },
+    {
+      "id": "ascent",
+      "name": "Ascent",
+      "description": "Techfest platform for teams, QR entry, submissions and event administration.",
+      "status": "Archive",
+      "stack": [
+        "JavaScript"
+      ],
+      "repo": "https://github.com/Muneer320/dashboard",
+      "links": {
+        "Case study": "https://muneer320.tech/projects/ascent/"
+      }
+    },
+    {
+      "id": "exhacker",
+      "name": "exHacker",
+      "description": "Research hackathon ideas, compare stacks and export a shared build plan.",
+      "status": "Local demo",
+      "stack": [
+        "Python"
+      ],
+      "repo": "https://github.com/Muneer320/exHacker",
+      "links": {
+        "Case study": "https://muneer320.tech/projects/exhacker/"
+      }
+    },
+    {
+      "id": "agrisense",
+      "name": "AgriSense",
+      "description": "Field and season records, crop planning and a journal for farm decisions.",
+      "status": "Prototype",
+      "stack": [
+        "Python"
+      ],
+      "repo": "https://github.com/Muneer320/AgriSense",
+      "links": {}
+    },
+    {
+      "id": "counterproof",
+      "name": "CounterProof",
+      "description": "Negotiation seller that respects stock, discount and minimum-profit rules.",
+      "status": "Prototype",
+      "stack": [
+        "Python"
+      ],
+      "repo": "https://github.com/Muneer320/CounterProof",
+      "links": {}
+    },
+    {
+      "id": "boop",
+      "name": "BOOP Web",
+      "description": "Create printable word-search books or play puzzles in the browser.",
+      "status": "Web app",
+      "stack": [
+        "JavaScript"
+      ],
+      "repo": "https://github.com/Muneer320/BOOP-web",
+      "links": {}
+    },
+    {
+      "id": "regit",
+      "name": "ReGit",
+      "description": "Versioned research files, shared drafts and sentence-level prose merges.",
+      "status": "Local demo",
+      "stack": [
+        "Python"
+      ],
+      "repo": "https://github.com/Muneer320/ReGit",
+      "links": {}
+    },
+    {
+      "id": "rhinobox",
+      "name": "RhinoBox",
+      "description": "Organize files and route JSON into PostgreSQL or MongoDB stores.",
+      "status": "Prototype",
+      "stack": [
+        "Go",
+        "PostgreSQL",
+        "MongoDB"
+      ],
+      "repo": "https://github.com/Muneer320/RhinoBox",
+      "links": {}
+    },
+    {
+      "id": "oauth-atlas",
+      "name": "OAuth Atlas",
+      "description": "Source-backed OAuth setup and approval guides for developers and agents.",
+      "status": "Web app",
+      "stack": [
+        "TypeScript"
+      ],
+      "repo": "https://github.com/Muneer320/oauth-atlas",
+      "links": {}
+    },
+    {
+      "id": "meraward",
+      "name": "MeraWard",
+      "description": "Find a municipal ward, prepare a civic complaint and generate a letter.",
+      "status": "Prototype",
+      "stack": [
+        "Python"
+      ],
+      "repo": "https://github.com/amritkang165/meraward",
+      "links": {
+        "Case study": "https://muneer320.tech/projects/meraward/"
+      }
+    },
+    {
+      "id": "one-missing-question",
+      "name": "One Missing Question",
+      "description": "Turn an unresolved planning chat into one useful follow-up question.",
+      "status": "Local demo",
+      "stack": [
+        "JavaScript"
+      ],
+      "repo": "https://github.com/Muneer320/one-missing-question",
+      "links": {}
+    }
+  ],
+  "oss": {
+    "mergedPRs": 107,
+    "repositories": 40,
+    "checked": "2026-12-09",
+    "scope": "All-time public authored merged PRs in reviewed independent upstream repositories; personal, agency, college, team and promotional work excluded.",
+    "highlights": [
+      {
+        "name": "Gookit",
+        "count": 41,
+        "work": "Across nine Go libraries: utilities, configuration, validation and more."
+      },
+      {
+        "name": "Chroma",
+        "count": 14,
+        "work": "Syntax-lexer fixes in Go."
+      },
+      {
+        "name": "Microsoft",
+        "count": 10,
+        "work": "Kiota Python and JSON serialization for Go."
+      },
+      {
+        "name": "Google",
+        "count": 2,
+        "work": "go-github and Benchmark."
+      },
+      {
+        "name": "NVIDIA",
+        "count": 1,
+        "work": "SkillEvaluator reporting paths."
+      },
+      {
+        "name": "Apache",
+        "count": 1,
+        "work": "DataFusion partition parsing."
+      },
+      {
+        "name": "OpenSSF",
+        "count": 1,
+        "work": "Scorecard."
+      }
+    ],
+    "examples": [
+      {
+        "description": "Keep POSIX filenames intact in SARIF and JUnit reports, including backslashes.",
+        "url": "https://github.com/NVIDIA/SkillEvaluator/pull/968"
+      },
+      {
+        "description": "Let API clients clear runner-group workflow lists without omitting the field.",
+        "url": "https://github.com/google/go-github/pull/4735"
+      },
+      {
+        "description": "Serialize false-valued Python models instead of silently dropping their fields.",
+        "url": "https://github.com/microsoft/kiota-python/pull/920"
+      },
+      {
+        "description": "Read Hive partitions from directories, never from a key=value filename.",
+        "url": "https://github.com/apache/datafusion/pull/27151"
+      }
+    ],
+    "acceptedWork": [
+      {
+        "repository": "aavvvacado/Hand-sign-Cricket",
+        "url": "https://github.com/aavvvacado/Hand-sign-Cricket/pull/8"
+      },
+      {
+        "repository": "alecthomas/chroma",
+        "url": "https://github.com/alecthomas/chroma/pull/1537"
+      },
+      {
+        "repository": "alecthomas/chroma",
+        "url": "https://github.com/alecthomas/chroma/pull/1538"
+      },
+      {
+        "repository": "alecthomas/chroma",
+        "url": "https://github.com/alecthomas/chroma/pull/1539"
+      },
+      {
+        "repository": "alecthomas/chroma",
+        "url": "https://github.com/alecthomas/chroma/pull/1541"
+      },
+      {
+        "repository": "alecthomas/chroma",
+        "url": "https://github.com/alecthomas/chroma/pull/1542"
+      },
+      {
+        "repository": "alecthomas/chroma",
+        "url": "https://github.com/alecthomas/chroma/pull/1544"
+      },
+      {
+        "repository": "alecthomas/chroma",
+        "url": "https://github.com/alecthomas/chroma/pull/1546"
+      },
+      {
+        "repository": "alecthomas/chroma",
+        "url": "https://github.com/alecthomas/chroma/pull/1548"
+      },
+      {
+        "repository": "alecthomas/chroma",
+        "url": "https://github.com/alecthomas/chroma/pull/1550"
+      },
+      {
+        "repository": "alecthomas/chroma",
+        "url": "https://github.com/alecthomas/chroma/pull/1552"
+      },
+      {
+        "repository": "alecthomas/chroma",
+        "url": "https://github.com/alecthomas/chroma/pull/1556"
+      },
+      {
+        "repository": "alecthomas/chroma",
+        "url": "https://github.com/alecthomas/chroma/pull/1557"
+      },
+      {
+        "repository": "alecthomas/chroma",
+        "url": "https://github.com/alecthomas/chroma/pull/1575"
+      },
+      {
+        "repository": "alecthomas/chroma",
+        "url": "https://github.com/alecthomas/chroma/pull/1582"
+      },
+      {
+        "repository": "alecthomas/kong",
+        "url": "https://github.com/alecthomas/kong/pull/691"
+      },
+      {
+        "repository": "apache/datafusion",
+        "url": "https://github.com/apache/datafusion/pull/27151"
+      },
+      {
+        "repository": "csernazs/pytest-httpserver",
+        "url": "https://github.com/csernazs/pytest-httpserver/pull/550"
+      },
+      {
+        "repository": "csernazs/pytest-httpserver",
+        "url": "https://github.com/csernazs/pytest-httpserver/pull/554"
+      },
+      {
+        "repository": "csernazs/pytest-httpserver",
+        "url": "https://github.com/csernazs/pytest-httpserver/pull/555"
+      },
+      {
+        "repository": "datavorous/datavorous",
+        "url": "https://github.com/datavorous/datavorous/pull/1"
+      },
+      {
+        "repository": "DFanso/commit-msg",
+        "url": "https://github.com/DFanso/commit-msg/pull/34"
+      },
+      {
+        "repository": "DFanso/commit-msg",
+        "url": "https://github.com/DFanso/commit-msg/pull/45"
+      },
+      {
+        "repository": "DFanso/commit-msg",
+        "url": "https://github.com/DFanso/commit-msg/pull/67"
+      },
+      {
+        "repository": "DFanso/commit-msg",
+        "url": "https://github.com/DFanso/commit-msg/pull/74"
+      },
+      {
+        "repository": "DFanso/commit-msg",
+        "url": "https://github.com/DFanso/commit-msg/pull/78"
+      },
+      {
+        "repository": "DFanso/commit-msg",
+        "url": "https://github.com/DFanso/commit-msg/pull/99"
+      },
+      {
+        "repository": "dgilland/pydash",
+        "url": "https://github.com/dgilland/pydash/pull/502"
+      },
+      {
+        "repository": "dgilland/pydash",
+        "url": "https://github.com/dgilland/pydash/pull/506"
+      },
+      {
+        "repository": "dromara/carbon",
+        "url": "https://github.com/dromara/carbon/pull/417"
+      },
+      {
+        "repository": "gabriel-vasile/mimetype",
+        "url": "https://github.com/gabriel-vasile/mimetype/pull/869"
+      },
+      {
+        "repository": "go-co-op/gocron",
+        "url": "https://github.com/go-co-op/gocron/pull/1020"
+      },
+      {
+        "repository": "google/benchmark",
+        "url": "https://github.com/google/benchmark/pull/2404"
+      },
+      {
+        "repository": "google/go-github",
+        "url": "https://github.com/google/go-github/pull/4735"
+      },
+      {
+        "repository": "gookit/color",
+        "url": "https://github.com/gookit/color/pull/138"
+      },
+      {
+        "repository": "gookit/color",
+        "url": "https://github.com/gookit/color/pull/139"
+      },
+      {
+        "repository": "gookit/color",
+        "url": "https://github.com/gookit/color/pull/140"
+      },
+      {
+        "repository": "gookit/color",
+        "url": "https://github.com/gookit/color/pull/145"
+      },
+      {
+        "repository": "gookit/config",
+        "url": "https://github.com/gookit/config/pull/239"
+      },
+      {
+        "repository": "gookit/config",
+        "url": "https://github.com/gookit/config/pull/240"
+      },
+      {
+        "repository": "gookit/config",
+        "url": "https://github.com/gookit/config/pull/242"
+      },
+      {
+        "repository": "gookit/config",
+        "url": "https://github.com/gookit/config/pull/243"
+      },
+      {
+        "repository": "gookit/config",
+        "url": "https://github.com/gookit/config/pull/244"
+      },
+      {
+        "repository": "gookit/config",
+        "url": "https://github.com/gookit/config/pull/246"
+      },
+      {
+        "repository": "gookit/event",
+        "url": "https://github.com/gookit/event/pull/102"
+      },
+      {
+        "repository": "gookit/filter",
+        "url": "https://github.com/gookit/filter/pull/97"
+      },
+      {
+        "repository": "gookit/filter",
+        "url": "https://github.com/gookit/filter/pull/98"
+      },
+      {
+        "repository": "gookit/gcli",
+        "url": "https://github.com/gookit/gcli/pull/180"
+      },
+      {
+        "repository": "gookit/gcli",
+        "url": "https://github.com/gookit/gcli/pull/181"
+      },
+      {
+        "repository": "gookit/gcli",
+        "url": "https://github.com/gookit/gcli/pull/182"
+      },
+      {
+        "repository": "gookit/goutil",
+        "url": "https://github.com/gookit/goutil/pull/330"
+      },
+      {
+        "repository": "gookit/goutil",
+        "url": "https://github.com/gookit/goutil/pull/331"
+      },
+      {
+        "repository": "gookit/goutil",
+        "url": "https://github.com/gookit/goutil/pull/333"
+      },
+      {
+        "repository": "gookit/goutil",
+        "url": "https://github.com/gookit/goutil/pull/337"
+      },
+      {
+        "repository": "gookit/goutil",
+        "url": "https://github.com/gookit/goutil/pull/338"
+      },
+      {
+        "repository": "gookit/goutil",
+        "url": "https://github.com/gookit/goutil/pull/340"
+      },
+      {
+        "repository": "gookit/goutil",
+        "url": "https://github.com/gookit/goutil/pull/344"
+      },
+      {
+        "repository": "gookit/goutil",
+        "url": "https://github.com/gookit/goutil/pull/345"
+      },
+      {
+        "repository": "gookit/goutil",
+        "url": "https://github.com/gookit/goutil/pull/349"
+      },
+      {
+        "repository": "gookit/goutil",
+        "url": "https://github.com/gookit/goutil/pull/352"
+      },
+      {
+        "repository": "gookit/goutil",
+        "url": "https://github.com/gookit/goutil/pull/353"
+      },
+      {
+        "repository": "gookit/ini",
+        "url": "https://github.com/gookit/ini/pull/124"
+      },
+      {
+        "repository": "gookit/ini",
+        "url": "https://github.com/gookit/ini/pull/126"
+      },
+      {
+        "repository": "gookit/ini",
+        "url": "https://github.com/gookit/ini/pull/128"
+      },
+      {
+        "repository": "gookit/ini",
+        "url": "https://github.com/gookit/ini/pull/129"
+      },
+      {
+        "repository": "gookit/slog",
+        "url": "https://github.com/gookit/slog/pull/187"
+      },
+      {
+        "repository": "gookit/slog",
+        "url": "https://github.com/gookit/slog/pull/188"
+      },
+      {
+        "repository": "gookit/slog",
+        "url": "https://github.com/gookit/slog/pull/190"
+      },
+      {
+        "repository": "gookit/slog",
+        "url": "https://github.com/gookit/slog/pull/192"
+      },
+      {
+        "repository": "gookit/slog",
+        "url": "https://github.com/gookit/slog/pull/196"
+      },
+      {
+        "repository": "gookit/validate",
+        "url": "https://github.com/gookit/validate/pull/364"
+      },
+      {
+        "repository": "gookit/validate",
+        "url": "https://github.com/gookit/validate/pull/368"
+      },
+      {
+        "repository": "gookit/validate",
+        "url": "https://github.com/gookit/validate/pull/369"
+      },
+      {
+        "repository": "gookit/validate",
+        "url": "https://github.com/gookit/validate/pull/370"
+      },
+      {
+        "repository": "gookit/validate",
+        "url": "https://github.com/gookit/validate/pull/374"
+      },
+      {
+        "repository": "jedib0t/go-pretty",
+        "url": "https://github.com/jedib0t/go-pretty/pull/478"
+      },
+      {
+        "repository": "jedib0t/go-pretty",
+        "url": "https://github.com/jedib0t/go-pretty/pull/481"
+      },
+      {
+        "repository": "jedib0t/go-pretty",
+        "url": "https://github.com/jedib0t/go-pretty/pull/485"
+      },
+      {
+        "repository": "mattn/go-shellwords",
+        "url": "https://github.com/mattn/go-shellwords/pull/90"
+      },
+      {
+        "repository": "microsoft/kiota-python",
+        "url": "https://github.com/microsoft/kiota-python/pull/870"
+      },
+      {
+        "repository": "microsoft/kiota-python",
+        "url": "https://github.com/microsoft/kiota-python/pull/872"
+      },
+      {
+        "repository": "microsoft/kiota-python",
+        "url": "https://github.com/microsoft/kiota-python/pull/875"
+      },
+      {
+        "repository": "microsoft/kiota-python",
+        "url": "https://github.com/microsoft/kiota-python/pull/889"
+      },
+      {
+        "repository": "microsoft/kiota-python",
+        "url": "https://github.com/microsoft/kiota-python/pull/893"
+      },
+      {
+        "repository": "microsoft/kiota-python",
+        "url": "https://github.com/microsoft/kiota-python/pull/895"
+      },
+      {
+        "repository": "microsoft/kiota-python",
+        "url": "https://github.com/microsoft/kiota-python/pull/920"
+      },
+      {
+        "repository": "microsoft/kiota-python",
+        "url": "https://github.com/microsoft/kiota-python/pull/922"
+      },
+      {
+        "repository": "microsoft/kiota-python",
+        "url": "https://github.com/microsoft/kiota-python/pull/944"
+      },
+      {
+        "repository": "microsoft/kiota-serialization-json-go",
+        "url": "https://github.com/microsoft/kiota-serialization-json-go/pull/252"
+      },
+      {
+        "repository": "NVIDIA/SkillEvaluator",
+        "url": "https://github.com/NVIDIA/SkillEvaluator/pull/968"
+      },
+      {
+        "repository": "olekukonko/tablewriter",
+        "url": "https://github.com/olekukonko/tablewriter/pull/377"
+      },
+      {
+        "repository": "ossf/scorecard",
+        "url": "https://github.com/ossf/scorecard/pull/5421"
+      },
+      {
+        "repository": "PyO3/maturin",
+        "url": "https://github.com/PyO3/maturin/pull/3356"
+      },
+      {
+        "repository": "pypa/virtualenv",
+        "url": "https://github.com/pypa/virtualenv/pull/3542"
+      },
+      {
+        "repository": "pytest-dev/pytest-order",
+        "url": "https://github.com/pytest-dev/pytest-order/pull/281"
+      },
+      {
+        "repository": "python-cmd2/cmd2",
+        "url": "https://github.com/python-cmd2/cmd2/pull/1868"
+      },
+      {
+        "repository": "python-semver/python-semver",
+        "url": "https://github.com/python-semver/python-semver/pull/525"
+      },
+      {
+        "repository": "rayss868/WaGramDeskLite",
+        "url": "https://github.com/rayss868/WaGramDeskLite/pull/12"
+      },
+      {
+        "repository": "rayss868/WaGramDeskLite",
+        "url": "https://github.com/rayss868/WaGramDeskLite/pull/13"
+      },
+      {
+        "repository": "rayss868/WaGramDeskLite",
+        "url": "https://github.com/rayss868/WaGramDeskLite/pull/14"
+      },
+      {
+        "repository": "rayss868/WaGramDeskLite",
+        "url": "https://github.com/rayss868/WaGramDeskLite/pull/15"
+      },
+      {
+        "repository": "rayss868/WaGramDeskLite",
+        "url": "https://github.com/rayss868/WaGramDeskLite/pull/16"
+      },
+      {
+        "repository": "sqlfluff/sqlfluff",
+        "url": "https://github.com/sqlfluff/sqlfluff/pull/9028"
+      },
+      {
+        "repository": "surajkareppagol/sort-image",
+        "url": "https://github.com/surajkareppagol/sort-image/pull/1"
+      },
+      {
+        "repository": "tinylibs/tinybench",
+        "url": "https://github.com/tinylibs/tinybench/pull/752"
+      },
+      {
+        "repository": "vacanza/holidays",
+        "url": "https://github.com/vacanza/holidays/pull/4376"
+      },
+      {
+        "repository": "Women-Devs-SG/bibsnbub",
+        "url": "https://github.com/Women-Devs-SG/bibsnbub/pull/18"
+      }
+    ]
+  },
+  "about": "The fun part is following a question until it stops being mysterious. I enjoy the work between an awkward idea and something somebody can actually use: tracing a bug, untangling backend logic, building a tool, and staying around to improve it. Open source gives that curiosity somewhere to be useful beyond my own projects."
+}

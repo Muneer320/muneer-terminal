@@ -1,0 +1,42 @@
+{
+  "name": "muneer320",
+  "version": "0.1.0",
+  "description": "Curiosity, made runnable. Muneer Alam in your terminal: engineering, open source, books, rain and a move on the chessboard.",
+  "type": "module",
+  "bin": {
+    "muneer320": "bin/muneer320.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "data/",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node bin/muneer320.mjs",
+    "serve": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test"
+  },
+  "author": "Muneer Alam <muneer.alam320@gmail.com>",
+  "license": "MIT",
+  "keywords": [
+    "muneer320",
+    "portfolio",
+    "terminal",
+    "open-source",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Muneer320/muneer-terminal.git"
+  },
+  "homepage": "https://cli.muneer320.tech",
+  "bugs": {
+    "url": "https://github.com/Muneer320/muneer-terminal/issues"
+  }
+}
