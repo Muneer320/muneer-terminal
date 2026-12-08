@@ -40,7 +40,7 @@ The actual package can be built and run locally:
 
 ```sh
 node scripts/arch.mjs
-npx --yes --offline --package ./dist/muneer320-0.1.1.tgz -- muneer320 --static
+npx --yes --offline --package ./dist/muneer320-0.1.2.tgz -- muneer320 --static
 ```
 
 The packed npm distribution includes only the CLI, renderer, public data, package metadata, README and license. It works offline after installation.
@@ -49,8 +49,8 @@ The packed npm distribution includes only the CLI, renderer, public data, packag
 
 ```sh
 curl -fsSL https://muneer320.tech
-git clone https://muneer320.tech muneer-profile
-cd muneer-profile
+git clone https://muneer320.tech
+cd muneer320.tech
 npm start
 ```
 
@@ -80,7 +80,7 @@ The server binds to loopback by default. Text is plain UTF-8, with optional `?co
 node scripts/arch.mjs
 cd dist
 makepkg -s
-sudo pacman -U ./muneer320-0.1.1-1-any.pkg.tar.zst
+sudo pacman -U ./muneer320-0.1.2-1-any.pkg.tar.zst
 pacman -Qi muneer320
 muneer320
 ```
