@@ -1,6 +1,6 @@
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile, rm } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { pkg } from '../lib/profile.mjs';
@@ -14,7 +14,7 @@ if (process.platform === 'win32') npmArgs.unshift(process.env.npm_execpath || pa
 const report = JSON.parse(execFileSync(npmCommand, npmArgs, { cwd: root, encoding: 'utf8' }));
 const packed = Array.isArray(report) ? report[0] : report[pkg.name];
 const hash = createHash('sha256').update(await readFile(path.join(out, packed.filename))).digest('hex');
-const recipe = source => `# Maintainer: Muneer Alam <muneer.alam320@gmail.com>
+const recipe = (source, checksum = hash) => `# Maintainer: Muneer Alam <muneer.alam320@gmail.com>
 pkgname=muneer320
 pkgver=${pkg.version}
 pkgrel=1
@@ -24,7 +24,7 @@ url='https://muneer320.tech'
 license=('MIT')
 depends=('nodejs>=22')
 source=("${source}")
-sha256sums=('${hash}')
+sha256sums=('${checksum}')
 
 package() {
   install -Dm755 "$srcdir/package/bin/muneer320.mjs" "$pkgdir/usr/lib/muneer320/bin/muneer320.mjs"
@@ -42,6 +42,17 @@ package() {
 }
 `;
 await writeFile(path.join(out, 'PKGBUILD'), recipe(packed.filename));
-await writeFile(path.join(out, 'PKGBUILD.aur-draft'), recipe(`${packed.filename}::https://registry.npmjs.org/${pkg.name}/-/${packed.filename}`));
+// A published network source must use the registry bytes, not a local repack.
+const registryArchive = `https://registry.npmjs.org/${pkg.name}/-/${packed.filename}`;
+const draft = path.join(out, 'PKGBUILD.aur-draft');
+try {
+  const response = await fetch(registryArchive, { signal: AbortSignal.timeout(15000) });
+  if (!response.ok) throw new Error(`Registry archive returned ${response.status}`);
+  const registryHash = createHash('sha256').update(Buffer.from(await response.arrayBuffer())).digest('hex');
+  await writeFile(draft, recipe(`${pkg.name}-${pkg.version}-registry.tgz::${registryArchive}`, registryHash));
+} catch {
+  await rm(draft, { force: true });
+  console.log('Network recipe skipped: the published archive could not be verified.');
+}
 await writeFile(path.join(out, 'SHA256SUMS'), `${hash}  ${packed.filename}\n`);
-console.log(`Packed ${packed.filename}; wrote local PKGBUILD and a separate unpublished AUR recipe.`);
+console.log(`Packed ${packed.filename}; wrote the local PKGBUILD; network recipe requires verified registry bytes.`);
