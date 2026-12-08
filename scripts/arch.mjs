@@ -28,6 +28,8 @@ sha256sums=('${hash}')
 
 package() {
   install -Dm755 "$srcdir/package/bin/muneer320.mjs" "$pkgdir/usr/lib/muneer320/bin/muneer320.mjs"
+  # npm normalizes executable shebangs; makepkg must do that explicitly.
+  sed -i '1s/\\r$//' "$pkgdir/usr/lib/muneer320/bin/muneer320.mjs"
   for file in profile.mjs render.mjs; do
     install -Dm644 "$srcdir/package/lib/$file" "$pkgdir/usr/lib/muneer320/lib/$file"
   done
