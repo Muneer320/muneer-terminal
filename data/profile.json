@@ -2,16 +2,17 @@
   "name": "Muneer Alam",
   "handle": "Muneer320",
   "snapshot": "2026-12-09",
-  "headline": "Curiosity, made runnable.",
-  "intro": "I like figuring out why things work, why they break, and what would make them better. That curiosity usually turns into software: useful tools, backend systems, and small fixes in shared foundations.",
+  "headline": "Software for people. Infrastructure for life.",
+  "intro": "I build software for people and infrastructure for my own life. Through ParaPixel, I have worked on client products reaching hundreds of thousands of users. Elsewhere, I make developer tools, operational platforms, and systems for knowledge, continuity and everyday workflows.",
   "education": [
     "Scaler School of Technology / Computer Science / Class of 2029",
     "BITS Pilani / B.Sc. Computer Science"
   ],
   "approach": [
-    "Make the bug explain itself before asking it to leave.",
-    "A predictable core leaves room for interesting ideas around it.",
     "Build it. Use it. Notice what is awkward. Repeat.",
+    "Solve the workflow, not just the first screen. Stay around for what happens after delivery.",
+    "Make the bug explain itself before asking it to leave.",
+    "Keep information inspectable and the handoff useful to the next person, including future-me.",
     "Keep learning things that are interesting, even before they have a practical use."
   ],
   "now": [
@@ -21,7 +22,7 @@
   "interests": {
     "summary": "A book to disappear into, rain in the background, and usually more thoughts than fit in a short note.",
     "details": {
-      "Reading": "Harry Potter, a different world for a while, and the pleasure of getting lost in a story.",
+      "Reading": "Artemis Fowl, Harry Potter, other genres, and the pleasure of disappearing into a story.",
       "Rain": "Good company for a book, a long thought, or an evening with no particular plan.",
       "Writing": "Some thoughts need a paragraph. Others apparently need an entire journal.",
       "Play": "Chess for the next move. Minecraft for the next thing to build.",
@@ -710,5 +711,5 @@
       }
     ]
   },
-  "about": "The fun part is following a question until it stops being mysterious. I enjoy the work between an awkward idea and something somebody can actually use: tracing a bug, untangling backend logic, building a tool, and staying around to improve it. Open source gives that curiosity somewhere to be useful beyond my own projects."
+  "about": "I like when a recurring problem becomes something I can build. That has taken me from client platforms and developer tools to operational software and the systems I use to carry knowledge, context and everyday workflows forward.\n\nThrough ParaPixel DigiServices, which I co-founded, I’ve worked on client products reaching hundreds of thousands of users. The work spans social platforms, games, hospital systems, CRMs and custom applications. It means understanding the workflow, building the product, and staying responsible after delivery.\n\nSome of my work lives in my own repositories. Some ends up upstream in software other people depend on. Backend systems, developer tools and useful products are where I spend a lot of my time; an unfamiliar problem is usually a reason to investigate.\n\nI build things that reduce the friction around doing the work: a versioned personal knowledge vault, context and handoff tools for longer-running work, and small automations that save future-me from repeating the same chore.\n\nPython is home. Books, astronomy, rain, journaling, chess, Minecraft and chemistry all have a place outside the editor."
 }

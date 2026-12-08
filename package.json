@@ -1,7 +1,7 @@
 {
   "name": "muneer320",
   "version": "0.1.1",
-  "description": "Curiosity, made runnable. Muneer Alam in your terminal: engineering, open source, books, rain and a move on the chessboard.",
+  "description": "Muneer Alam in your terminal: software products, life infrastructure, client work, open source, books and a few detours.",
   "type": "module",
   "bin": {
     "muneer320": "bin/muneer320.mjs"
@@ -35,7 +35,7 @@
     "type": "git",
     "url": "git+https://github.com/Muneer320/muneer-terminal.git"
   },
-  "homepage": "https://cli.muneer320.tech",
+  "homepage": "https://muneer320.tech",
   "bugs": {
     "url": "https://github.com/Muneer320/muneer-terminal/issues"
   }

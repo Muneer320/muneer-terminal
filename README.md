@@ -1,8 +1,8 @@
 # Muneer / Workbench
 
-**Curiosity, made runnable.**
+**Software for people. Infrastructure for life.**
 
-I like figuring out why things work, why they break, and what would make them better. This is a few doors into my world: software, shared foundations, books, rain, and a move on the chessboard.
+A few doors into my world: software products, ParaPixel client work, life infrastructure, developer tools, open source, books, rain and a move on the chessboard.
 
 The same curated profile powers an offline Node CLI, text/JSON HTTP responses, a clonable Git content export and an Arch package. No runtime dependencies, telemetry, remote joke APIs, machine scans or install hooks.
 
@@ -40,7 +40,7 @@ The actual package can be built and run locally:
 
 ```sh
 node scripts/arch.mjs
-npx --yes --offline --package ./dist/muneer320-0.1.0.tgz -- muneer320 --static
+npx --yes --offline --package ./dist/muneer320-0.1.1.tgz -- muneer320 --static
 ```
 
 The packed npm distribution includes only the CLI, renderer, public data, package metadata, README and license. It works offline after installation.
@@ -48,12 +48,13 @@ The packed npm distribution includes only the CLI, renderer, public data, packag
 ## curl / Git
 
 ```sh
-curl -fsSL https://cli.muneer320.tech
-curl -fsSL https://cli.muneer320.tech/about
-curl -fsSL https://cli.muneer320.tech/offscreen
-git clone https://cli.muneer320.tech muneer-profile
-node muneer-profile/bin/muneer320.mjs
+curl -fsSL https://muneer320.tech
+git clone https://muneer320.tech muneer-profile
+cd muneer-profile
+npm start
 ```
+
+The main domain serves the website in browsers, a text card to terminal clients, and a generated developer portrait to Git. This repository maintains the executable npm card and its compatible standalone service.
 
 For local development:
 
@@ -79,7 +80,7 @@ The server binds to loopback by default. Text is plain UTF-8, with optional `?co
 node scripts/arch.mjs
 cd dist
 makepkg -s
-sudo pacman -U ./muneer320-0.1.0-1-any.pkg.tar.zst
+sudo pacman -U ./muneer320-0.1.1-1-any.pkg.tar.zst
 pacman -Qi muneer320
 muneer320
 ```
