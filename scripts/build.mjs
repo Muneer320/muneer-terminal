@@ -9,6 +9,8 @@ import { render } from '../lib/render.mjs';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const out = path.join(root, 'dist');
 await mkdir(out, { recursive: true });
+await mkdir(path.join(root, 'public'), { recursive: true });
+await writeFile(path.join(root, 'public', 'card.txt'), render('card'));
 for (const command of ['card', 'about', 'projects', 'oss', 'now', 'offscreen', 'rain', 'chess', 'stack', 'links', 'package', 'help']) {
   await writeFile(path.join(out, `${command}.txt`), render(command));
   await writeFile(path.join(out, `${command}.json`), JSON.stringify(query(command), null, 2) + '\n');
