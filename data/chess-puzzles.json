@@ -1,0 +1,300 @@
+[
+  {
+    "id": "fqDpQ",
+    "title": "Win loose material",
+    "fen": "2r2rk1/pp1b2pp/1q2pb2/3pNn2/1P1n4/P2Q3P/1B2BPP1/RN3RK1 w - - 0 1",
+    "solution": [
+      "e5d7",
+      "d4e2",
+      "d3e2"
+    ],
+    "themes": [
+      "middlegame",
+      "short",
+      "advantage",
+      "fork",
+      "hangingPiece"
+    ],
+    "rating": 966,
+    "source": "https://lichess.org/training/fqDpQ"
+  },
+  {
+    "id": "8sa76",
+    "title": "Find the fork",
+    "fen": "8/5k1p/5rp1/p1qPQ3/8/7P/PP1R1PP1/6K1 b - - 1 1",
+    "solution": [
+      "c5c1",
+      "g1h2",
+      "c1d2"
+    ],
+    "themes": [
+      "endgame",
+      "short",
+      "crushing",
+      "fork"
+    ],
+    "rating": 1147,
+    "source": "https://lichess.org/training/8sa76"
+  },
+  {
+    "id": "6Cnej",
+    "title": "Make the pin count",
+    "fen": "2k5/pp3p2/2prn1p1/7p/2PN2qP/1PnQ1NP1/P4PK1/R3R3 b - - 1 1",
+    "solution": [
+      "e6f4",
+      "g2g1",
+      "f4d3"
+    ],
+    "themes": [
+      "middlegame",
+      "short",
+      "crushing",
+      "pin"
+    ],
+    "rating": 1207,
+    "source": "https://lichess.org/training/6Cnej"
+  },
+  {
+    "id": "UsIYA",
+    "title": "Find the skewer",
+    "fen": "6k1/6p1/1P1R3p/2rp4/5P2/6P1/7r/1R1K4 b - - 0 1",
+    "solution": [
+      "h2h1",
+      "d1e2",
+      "h1b1"
+    ],
+    "themes": [
+      "endgame",
+      "short",
+      "crushing",
+      "rookEndgame",
+      "skewer"
+    ],
+    "rating": 1136,
+    "source": "https://lichess.org/training/UsIYA"
+  },
+  {
+    "id": "xOz3k",
+    "title": "Hold the position",
+    "fen": "6k1/8/ppqr4/8/2P3Qp/1P6/P4P2/4R1K1 b - - 0 1",
+    "solution": [
+      "d6g6",
+      "g4g6",
+      "c6g6"
+    ],
+    "themes": [
+      "endgame",
+      "short",
+      "crushing",
+      "pin",
+      "defensiveMove"
+    ],
+    "rating": 671,
+    "source": "https://lichess.org/training/xOz3k"
+  },
+  {
+    "id": "kqLTQ",
+    "title": "A quiet pawn move",
+    "fen": "8/8/8/1K1p2P1/2P1b3/1P6/5P1k/8 b - - 0 1",
+    "solution": [
+      "d5d4",
+      "b5c5",
+      "d4d3"
+    ],
+    "themes": [
+      "endgame",
+      "short",
+      "crushing",
+      "quietMove",
+      "bishopEndgame"
+    ],
+    "rating": 1321,
+    "source": "https://lichess.org/training/kqLTQ"
+  },
+  {
+    "id": "xQh0G",
+    "title": "Race to promotion",
+    "fen": "8/1k6/8/p2p2p1/P2Pp1PP/2P2p2/5K2/8 b - - 0 1",
+    "solution": [
+      "g5h4",
+      "g4g5",
+      "h4h3",
+      "g5g6",
+      "h3h2",
+      "g6g7",
+      "h2h1q"
+    ],
+    "themes": [
+      "veryLong",
+      "endgame",
+      "advancedPawn",
+      "crushing",
+      "promotion",
+      "pawnEndgame"
+    ],
+    "rating": 1132,
+    "source": "https://lichess.org/training/xQh0G"
+  },
+  {
+    "id": "X1OMo",
+    "title": "Coordinate in the endgame",
+    "fen": "6k1/2r2p2/RP2p2p/3pP1p1/P7/4P1BP/3n1PP1/6K1 b - - 0 1",
+    "solution": [
+      "c7c1",
+      "g1h2",
+      "d2f1"
+    ],
+    "themes": [
+      "crushing",
+      "short",
+      "endgame"
+    ],
+    "rating": 1216,
+    "source": "https://lichess.org/training/X1OMo"
+  },
+  {
+    "id": "OC9ev",
+    "title": "A pawn ending",
+    "fen": "8/7p/6p1/8/K2k1PPP/8/8/8 b - - 0 1",
+    "solution": [
+      "d4e4",
+      "f4f5",
+      "g6f5"
+    ],
+    "themes": [
+      "crushing",
+      "short",
+      "pawnEndgame",
+      "endgame"
+    ],
+    "rating": 1258,
+    "source": "https://lichess.org/training/OC9ev"
+  },
+  {
+    "id": "1CGLL",
+    "title": "The rook ending",
+    "fen": "8/6r1/4R3/8/3P1k1K/5P2/8/8 b - - 0 1",
+    "solution": [
+      "g7h7",
+      "e6h6",
+      "h7h6"
+    ],
+    "themes": [
+      "short",
+      "rookEndgame",
+      "endgame",
+      "mateIn2"
+    ],
+    "rating": 1305,
+    "source": "https://lichess.org/training/1CGLL"
+  },
+  {
+    "id": "1S0Rp",
+    "title": "A trapped piece",
+    "fen": "r2r2k1/p1n1ppbp/2pq2p1/8/1p3Pn1/1P2P1PP/P2PN3/1RBQRBK1 b - - 0 1",
+    "solution": [
+      "g4e3",
+      "d2e3",
+      "d6d1",
+      "e1d1",
+      "d8d1"
+    ],
+    "themes": [
+      "middlegame",
+      "crushing",
+      "long",
+      "trappedPiece"
+    ],
+    "rating": 1181,
+    "source": "https://lichess.org/training/1S0Rp"
+  },
+  {
+    "id": "TjgxE",
+    "title": "Uncover an attack",
+    "fen": "2r1r3/p2q1pkp/NpR3p1/3p4/QP1P1b2/5P2/P1R2PKP/8 w - - 1 1",
+    "solution": [
+      "c6g6",
+      "h7g6",
+      "a4d7"
+    ],
+    "themes": [
+      "middlegame",
+      "short",
+      "advantage",
+      "discoveredAttack"
+    ],
+    "rating": 1138,
+    "source": "https://lichess.org/training/TjgxE"
+  },
+  {
+    "id": "W7xbQ",
+    "title": "Calculate the sacrifice",
+    "fen": "2r3k1/1b3ppp/pp1p4/3q4/3n4/1P2RN1P/P2N1PP1/2Q3K1 w - - 1 1",
+    "solution": [
+      "c1c8",
+      "b7c8",
+      "e3e8"
+    ],
+    "themes": [
+      "mateIn2",
+      "middlegame",
+      "short",
+      "sacrifice",
+      "backRankMate"
+    ],
+    "rating": 1032,
+    "source": "https://lichess.org/training/W7xbQ"
+  },
+  {
+    "id": "fjyUr",
+    "title": "Finish the attack",
+    "fen": "r2q3r/pppbnppk/3bN3/4p3/3P2QP/2P5/P1PB1PP1/R3R1K1 w - - 1 1",
+    "solution": [
+      "g4g7"
+    ],
+    "themes": [
+      "oneMove",
+      "mateIn1",
+      "middlegame"
+    ],
+    "rating": 1092,
+    "source": "https://lichess.org/training/fjyUr"
+  },
+  {
+    "id": "QYtM2",
+    "title": "Force the finish",
+    "fen": "8/1p4pk/1Q1p3p/8/2p4P/5qP1/PPr4R/5RK1 b - - 0 1",
+    "solution": [
+      "f3g3",
+      "g1h1",
+      "g3h2"
+    ],
+    "themes": [
+      "short",
+      "endgame",
+      "mateIn2"
+    ],
+    "rating": 1172,
+    "source": "https://lichess.org/training/QYtM2"
+  },
+  {
+    "id": "CI93g",
+    "title": "An attacking sequence",
+    "fen": "r4k1r/pp4p1/2p2qp1/2b1Qb2/2B2P2/8/PP4PP/R1B2R1K b - - 1 1",
+    "solution": [
+      "h8h2",
+      "h1h2",
+      "f6h4"
+    ],
+    "themes": [
+      "mateIn2",
+      "middlegame",
+      "short",
+      "attraction",
+      "sacrifice",
+      "kingsideAttack"
+    ],
+    "rating": 1354,
+    "source": "https://lichess.org/training/CI93g"
+  }
+]

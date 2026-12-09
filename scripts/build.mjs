@@ -9,11 +9,14 @@ import { render } from '../lib/render.mjs';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const out = path.join(root, 'dist');
 await mkdir(out, { recursive: true });
+// Retire only these generated responses when rebuilding an older checkout.
+for (const name of ['systems.txt', 'systems.json']) await rm(path.join(out, name), { force: true });
 await mkdir(path.join(root, 'public'), { recursive: true });
 await writeFile(path.join(root, 'public', 'card.txt'), render('card'));
 for (const command of publicCommands.filter(command => command !== 'project')) {
-  await writeFile(path.join(out, `${command}.txt`), render(command));
-  await writeFile(path.join(out, `${command}.json`), JSON.stringify(query(command), null, 2) + '\n');
+  const data = query(command);
+  await writeFile(path.join(out, `${command}.txt`), render(command, [], { data }));
+  await writeFile(path.join(out, `${command}.json`), JSON.stringify(data, null, 2) + '\n');
 }
 await writeFile(path.join(out, 'profile.json'), JSON.stringify(profile, null, 2) + '\n');
 // A clean, curated content export: never copy an existing .git or private checkout.

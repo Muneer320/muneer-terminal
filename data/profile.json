@@ -3,21 +3,21 @@
   "handle": "Muneer320",
   "snapshot": "2026-12-09",
   "headline": "Software for people. Infrastructure for life.",
-  "intro": "I build software for people and infrastructure for my own life. Through ParaPixel, I have worked on client products reaching hundreds of thousands of users. Elsewhere, I make developer tools, operational platforms, and systems for knowledge, continuity and everyday workflows.",
+  "intro": "I build software products, client platforms and developer tools. Through ParaPixel, I have worked on products reaching hundreds of thousands of users. My own releases span Rust desktop software, Python packages on PyPI and this npm terminal portfolio.",
   "education": [
-    "Scaler School of Technology / Computer Science / Class of 2029",
-    "BITS Pilani / B.Sc. Computer Science"
+    "BITS Pilani / B.Sc. Computer Science",
+    "Scaler School of Technology / Computer Science / Class of 2029"
   ],
   "approach": [
     "Build it. Use it. Notice what is awkward. Repeat.",
     "Solve the workflow, not just the first screen. Stay around for what happens after delivery.",
     "Make the bug explain itself before asking it to leave.",
-    "Keep information inspectable and the handoff useful to the next person, including future-me.",
+    "Leave code, setup and documentation that someone else can actually use.",
     "Keep learning things that are interesting, even before they have a practical use."
   ],
   "now": [
     "Maintaining Klicky and safedump.",
-    "Selected as a Project Admin for Klicky in Elite Coders Winter of Code 2027."
+    "Project Admin for Klicky / Elite Coders Winter of Code 2027."
   ],
   "interests": {
     "summary": "A book to disappear into, rain in the background, and usually more thoughts than fit in a short note.",
@@ -27,7 +27,7 @@
       "Rain": "Good company for a book, a long thought, or an evening with no particular plan.",
       "Writing": "Some thoughts need a paragraph. Others apparently need an entire journal.",
       "Play": "Chess for the next move. Minecraft for the next thing to build.",
-      "Curiosity": "Chemistry has its own charm. So does taking a small piece of code and finding a better way to write it."
+      "Curiosity": "History, philosophy and random fun facts. There does not have to be a practical use for everything I find interesting."
     }
   },
   "links": {
@@ -41,18 +41,76 @@
   "stack": {
     "Languages": [
       "Python",
+      "TypeScript",
+      "JavaScript",
       "Rust",
       "Go",
-      "TypeScript",
-      "JavaScript"
+      "C++",
+      "Java",
+      "SQL",
+      "Bash"
+    ],
+    "Frontend": [
+      "React",
+      "Next.js",
+      "Tailwind CSS",
+      "Zustand",
+      "React Query"
+    ],
+    "Backend": [
+      "FastAPI",
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "WebSockets",
+      "Authentication / RBAC"
     ],
     "Data": [
       "PostgreSQL",
-      "MongoDB"
+      "MongoDB",
+      "MySQL",
+      "SQLite",
+      "Redis",
+      "Supabase",
+      "Convex"
     ],
-    "Tools": [
+    "Cloud": [
+      "AWS Lambda",
+      "AWS SAM",
+      "S3",
+      "SQS",
+      "DynamoDB",
+      "Vercel"
+    ],
+    "Delivery": [
       "Git",
-      "Docker"
+      "Docker",
+      "Linux",
+      "systemd",
+      "GitHub Actions",
+      "CI/CD"
+    ],
+    "AI workflows": [
+      "LLM orchestration",
+      "LangGraph",
+      "RAG",
+      "Structured outputs",
+      "Human review"
+    ],
+    "Quality": [
+      "pytest",
+      "Regression tests",
+      "Structured debugging",
+      "Logs",
+      "Code review"
+    ],
+    "Packaging": [
+      "PyPI",
+      "npm",
+      "Signed APT",
+      "Homebrew",
+      "Scoop",
+      "Microsoft Store"
     ],
     "Focus": [
       "Backend systems",
@@ -72,8 +130,20 @@
       ],
       "repo": "https://github.com/Muneer320/klicky",
       "links": {
-        "Install": "https://klicky.muneer320.tech/#install"
-      }
+        "Install": "https://klicky.muneer320.tech/#install",
+        "Readme": "https://github.com/Muneer320/klicky#readme",
+        "Demo": "https://klicky.muneer320.tech/#demo",
+        "Guide": "https://klicky.muneer320.tech/guide.html"
+      },
+      "purpose": "Give everyday typing a sound you enjoy, using the keyboard you already own.",
+      "features": [
+        "Ten included sound packs, custom recordings and volume controls.",
+        "Windows tray, macOS menu bar and Linux desktop integrations, including Omarchy Klicky Bar.",
+        "Select an audio output or follow the system default; normal playback stores no typed text and makes no network requests."
+      ],
+      "engineering": "Rust handles keyboard input and playback. Pack sounds are decoded when loaded and reused while you type.",
+      "platforms": "Linux / macOS / Windows 11",
+      "gettingStarted": "Listen to the sound demo, then choose the installer for your operating system."
     },
     {
       "id": "safedump",
@@ -86,8 +156,18 @@
       "repo": "https://github.com/Muneer320/safedump",
       "links": {
         "Usage": "https://github.com/Muneer320/safedump#capture-your-first-report",
-        "PyPI": "https://pypi.org/project/safedump/"
-      }
+        "PyPI": "https://pypi.org/project/safedump/",
+        "Readme": "https://github.com/Muneer320/safedump#readme"
+      },
+      "purpose": "Keep the values and execution context that a Python traceback leaves behind.",
+      "features": [
+        "Capture frame locals, exception chains and thread state into local JSON reports.",
+        "Choose privacy tiers, redaction rules and capture hooks.",
+        "Inspect reports in the terminal, export self-contained HTML or use the local browser viewer."
+      ],
+      "engineering": "Standard-library capture with sanitization before writing; Rich is optional for viewing.",
+      "gettingStarted": "Install: python -m pip install \"safedump[view]\". Follow Usage to capture your first report.",
+      "scope": "Review reports before sharing: automatic redaction cannot guarantee that all sensitive data is removed."
     },
     {
       "id": "codelines",
@@ -99,8 +179,18 @@
       ],
       "repo": "https://github.com/Muneer320/codelines",
       "links": {
-        "PyPI": "https://pypi.org/project/codelines/"
-      }
+        "PyPI": "https://pypi.org/project/codelines/",
+        "Readme": "https://github.com/Muneer320/codelines#readme"
+      },
+      "purpose": "Get a quick, scriptable map of how an unfamiliar codebase is distributed.",
+      "features": [
+        "Break down physical lines by extension and directory.",
+        "Respect nested .gitignore/.ignore rules and skip common dependency/build folders.",
+        "Filter by extension or depth; export complete JSON or CSV reports."
+      ],
+      "engineering": "Parallel chunked byte counting; terminal table limits do not truncate machine-readable exports.",
+      "gettingStarted": "Install: python -m pip install codelines. Run: codelines .",
+      "scope": "Counts physical lines, including blanks and comments."
     },
     {
       "id": "ascent",
@@ -108,11 +198,49 @@
       "description": "Techfest platform for teams, QR entry, submissions and event administration.",
       "status": "Archive",
       "stack": [
-        "JavaScript"
+        "JavaScript",
+        "React",
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Redis"
       ],
       "repo": "https://github.com/Muneer320/dashboard",
       "links": {
-        "Case study": "https://muneer320.tech/projects/ascent/"
+        "Case study": "https://muneer320.tech/projects/ascent/",
+        "Readme": "https://github.com/Muneer320/dashboard#readme"
+      },
+      "purpose": "Bring participant-facing and backstage event operations into one platform.",
+      "features": [
+        "Teams, registration, schedules and submissions.",
+        "QR validation, volunteer/booth workflows and admin tools.",
+        "Shared leaderboard state, event coins and activity/redemption workflows."
+      ],
+      "engineering": "React frontend, FastAPI services, PostgreSQL/Supabase records and Redis caching.",
+      "gettingStarted": "The README explains how to preview the archived public frontend locally.",
+      "scope": "Historical team-project archive. Original participant services are disconnected."
+    },
+    {
+      "id": "yugaantar",
+      "name": "Yugaantar",
+      "description": "Annual-fest platform for event discovery, registration, participant access and event operations.",
+      "status": "Completed / November 2026",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Convex"
+      ],
+      "purpose": "Connect the public fest experience with the participant, staff and admin workflows behind it.",
+      "features": [
+        "Explore events and schedules, register and manage participant submissions.",
+        "Support staff/admin participant records, entry passes and QR check-ins.",
+        "Bring judging/results, leaderboards and PlayerCam photo discovery into the fest platform."
+      ],
+      "engineering": "Next.js and Convex connect the public site with authenticated participant and operational workflows.",
+      "gettingStarted": "Explore the official fest website, event pages and schedule.",
+      "scope": "The 2026 fest concluded in November. Source code is private; the public website is linked below.",
+      "links": {
+        "Website": "https://yugaantar.org"
       }
     },
     {
@@ -121,12 +249,26 @@
       "description": "Research hackathon ideas, compare stacks and export a shared build plan.",
       "status": "Local demo",
       "stack": [
-        "Python"
+        "TypeScript",
+        "Next.js",
+        "Python",
+        "FastAPI",
+        "PostgreSQL"
       ],
       "repo": "https://github.com/Muneer320/exHacker",
       "links": {
-        "Case study": "https://muneer320.tech/projects/exhacker/"
-      }
+        "Case study": "https://muneer320.tech/projects/exhacker/",
+        "Readme": "https://github.com/Muneer320/exHacker#readme"
+      },
+      "purpose": "Help a hackathon team move from an open brief to an agreed build plan.",
+      "features": [
+        "Compare five researched directions with scores, source links, risks and effort estimates.",
+        "Refine the idea, edit the stack and approve decisions before generating the handoff.",
+        "Preview, copy or export ten Markdown documents, including PRD, architecture and agent instructions."
+      ],
+      "engineering": "Next.js and FastAPI with PostgreSQL, persisted jobs and approval snapshots; upstream changes invalidate affected documents.",
+      "gettingStarted": "Run the Docker Compose offline evaluation from the README; no provider key is needed for its fixtures.",
+      "scope": "The offline demo uses fixture research/model output; live AI and search require configured providers."
     },
     {
       "id": "agrisense",
@@ -134,10 +276,25 @@
       "description": "Field and season records, crop planning and a journal for farm decisions.",
       "status": "Prototype",
       "stack": [
-        "Python"
+        "TypeScript",
+        "Next.js",
+        "Python",
+        "FastAPI",
+        "PostgreSQL"
       ],
       "repo": "https://github.com/Muneer320/AgriSense",
-      "links": {}
+      "links": {
+        "Readme": "https://github.com/Muneer320/AgriSense#readme"
+      },
+      "purpose": "Keep field, crop-season and farm-decision records in one place.",
+      "features": [
+        "Register fields, track crop seasons and keep journal notes, spending and photos.",
+        "Upload a soil card for an editable human-confirmation workflow.",
+        "Explore planning, water and money screens that show missing evidence explicitly."
+      ],
+      "engineering": "Next.js frontend, authenticated FastAPI services and PostgreSQL; the local demo uses Firebase Auth Emulator.",
+      "gettingStarted": "Follow the README for the synthetic Docker demo and local account setup.",
+      "scope": "Team agriculture prototype; model-backed extraction needs configuration and recommendations are not validated agricultural advice."
     },
     {
       "id": "counterproof",
@@ -148,7 +305,19 @@
         "Python"
       ],
       "repo": "https://github.com/Muneer320/CounterProof",
-      "links": {}
+      "links": {
+        "Readme": "https://github.com/Muneer320/CounterProof#readme",
+        "Live demo": "https://counterproof.muneer320.tech"
+      },
+      "purpose": "Negotiate a sale while keeping stock, discount and margin rules intact.",
+      "features": [
+        "Negotiate prices and bundles with explicit agreement on the current legal bid.",
+        "Compare scripted scenarios or negotiate manually in the fictional store.",
+        "Inspect profit, decision explanations and independently checked receipt chains."
+      ],
+      "engineering": "Python standard library with separate transaction, pricing, policy and bid-forecasting components; no model download or API key.",
+      "gettingStarted": "Open the demo to negotiate manually, or follow the README to run the evaluator.",
+      "scope": "Competition seller and fictional-store demo; public scenario results are distinct from hidden-buyer performance."
     },
     {
       "id": "boop",
@@ -156,10 +325,24 @@
       "description": "Create printable word-search books or play puzzles in the browser.",
       "status": "Web app",
       "stack": [
-        "JavaScript"
+        "JavaScript",
+        "React",
+        "Python",
+        "FastAPI"
       ],
       "repo": "https://github.com/Muneer320/BOOP-web",
-      "links": {}
+      "links": {
+        "Readme": "https://github.com/Muneer320/BOOP-web#readme",
+        "Live demo": "https://boop-web.vercel.app"
+      },
+      "purpose": "Turn themed word lists into printable puzzle books, or play a puzzle in the browser.",
+      "features": [
+        "Use built-in topics, typed words or uploaded word lists.",
+        "Customize book artwork and generate a PDF with contents, puzzles and solutions.",
+        "Play difficulty modes with hints, a timer, saved progress and solved-grid export."
+      ],
+      "engineering": "React and FastAPI generate puzzle/solution SVGs and assemble PDF pages; each book gets a separate temporary workspace.",
+      "gettingStarted": "Open the app to play a puzzle or create a small themed book."
     },
     {
       "id": "regit",
@@ -167,10 +350,24 @@
       "description": "Versioned research files, shared drafts and sentence-level prose merges.",
       "status": "Local demo",
       "stack": [
-        "Python"
+        "Python",
+        "React",
+        "SQLite",
+        "WebSockets"
       ],
       "repo": "https://github.com/Muneer320/ReGit",
-      "links": {}
+      "links": {
+        "Readme": "https://github.com/Muneer320/ReGit#readme"
+      },
+      "purpose": "Keep research files, shared drafts and the history behind a finding together.",
+      "features": [
+        "Version mixed files and nested folders with immutable snapshots and historical downloads.",
+        "Edit live drafts together, then explicitly commit and publish a version.",
+        "Compare and merge prose at sentence level; trace keyword results to artifacts and commits."
+      ],
+      "engineering": "A Python process serves the React UI, API and WebSockets, backed by SQLite and content-addressed files.",
+      "gettingStarted": "Run the Docker demo in the README and open the same draft in two browser sessions.",
+      "scope": "Shared local prototype. Editing identities are not authenticated accounts; repository-wide tree merge is not implemented."
     },
     {
       "id": "rhinobox",
@@ -183,7 +380,18 @@
         "MongoDB"
       ],
       "repo": "https://github.com/Muneer320/RhinoBox",
-      "links": {}
+      "links": {
+        "Readme": "https://github.com/Muneer320/RhinoBox#readme"
+      },
+      "purpose": "Organize files and route JSON batches into a suitable kind of data store.",
+      "features": [
+        "Organize collections, search metadata/content, preview files and keep notes.",
+        "Inspect structural heuristics that recommend SQL or NoSQL storage.",
+        "Write through configured PostgreSQL/MongoDB adapters and download retained NDJSON archives."
+      ],
+      "engineering": "A Go API handles indexed files, structural JSON analysis and database adapters; responses distinguish inserted from archived records.",
+      "gettingStarted": "Run the local Docker demo with PostgreSQL and MongoDB, then upload a file or JSON batch.",
+      "scope": "Team-built, single-user local prototype; authentication and tenant isolation are not implemented."
     },
     {
       "id": "oauth-atlas",
@@ -191,10 +399,24 @@
       "description": "Source-backed OAuth setup and approval guides for developers and agents.",
       "status": "Web app",
       "stack": [
-        "TypeScript"
+        "TypeScript",
+        "Next.js",
+        "Redis"
       ],
       "repo": "https://github.com/Muneer320/oauth-atlas",
-      "links": {}
+      "links": {
+        "Readme": "https://github.com/Muneer320/oauth-atlas#readme",
+        "Live demo": "https://composio.muneer320.tech"
+      },
+      "purpose": "Understand the work and approval gates between registering an OAuth app and launching an integration.",
+      "features": [
+        "Explore scenario-specific Google, Slack and GitHub guides.",
+        "Research another app with its intended audience and actions.",
+        "Read cited evidence, next actions, uncertain waits and human handoff points in a shareable guide."
+      ],
+      "engineering": "Next.js and TypeScript coordinate research, draft validation and review; Redis stores saved guides.",
+      "gettingStarted": "Open a guide or research an app using its official HTTPS website.",
+      "scope": "A research and planning tool; provider registration and approval still happen with the provider."
     },
     {
       "id": "meraward",
@@ -202,12 +424,26 @@
       "description": "Find a municipal ward, prepare a civic complaint and generate a letter.",
       "status": "Prototype",
       "stack": [
-        "Python"
+        "Python",
+        "React",
+        "DynamoDB",
+        "S3",
+        "SQS"
       ],
       "repo": "https://github.com/amritkang165/meraward",
       "links": {
-        "Case study": "https://muneer320.tech/projects/meraward/"
-      }
+        "Case study": "https://muneer320.tech/projects/meraward/",
+        "Readme": "https://github.com/amritkang165/meraward#readme"
+      },
+      "purpose": "Connect a local civic problem with its ward and a complaint people can review and track.",
+      "features": [
+        "Start with a written account, photo or supported browser speech input.",
+        "Confirm the issue and location, then review English/Hindi letter drafts.",
+        "Track a complaint publicly while a private update link controls status changes."
+      ],
+      "engineering": "React and Python handlers use ward geometry and a queue worker; the local demo emulates DynamoDB, S3 and SQS.",
+      "gettingStarted": "Run Docker Compose from the README and submit a synthetic complaint.",
+      "scope": "The local demo uses historical Delhi ward boundaries and a delivery outbox; it does not contact real officials."
     },
     {
       "id": "one-missing-question",
@@ -215,10 +451,24 @@
       "description": "Turn an unresolved planning chat into one useful follow-up question.",
       "status": "Local demo",
       "stack": [
-        "JavaScript"
+        "JavaScript",
+        "Node.js",
+        "Ollama",
+        "Gemma"
       ],
       "repo": "https://github.com/Muneer320/one-missing-question",
-      "links": {}
+      "links": {
+        "Readme": "https://github.com/Muneer320/one-missing-question#readme"
+      },
+      "purpose": "Find the next useful question in a planning chat that has not reached a decision.",
+      "features": [
+        "Separate exact source excerpts from unresolved points and suggested next steps.",
+        "Reject model-generated quotes that are absent from the original conversation.",
+        "Review and edit the suggested question before using it."
+      ],
+      "engineering": "A dependency-free Node server calls Gemma through Ollama and validates structured output plus source excerpts.",
+      "gettingStarted": "Run Node.js and Ollama locally, then try the built-in sample chat.",
+      "scope": "No accounts or stored chat history. Real conversations should be processed locally with the participants' consent."
     }
   ],
   "oss": {
@@ -712,7 +962,7 @@
       }
     ]
   },
-  "about": "I like when a recurring problem becomes something I can build. That has taken me from client platforms and developer tools to operational software and the systems I use to carry knowledge, context and everyday workflows forward.\n\nThrough ParaPixel DigiServices, which I co-founded, I’ve worked on client products reaching hundreds of thousands of users. The work spans social platforms, games, hospital systems, CRMs and custom applications. It means understanding the workflow, building the product, and staying responsible after delivery.\n\nSome of my work lives in my own repositories. Some ends up upstream in software other people depend on. Backend systems, developer tools and useful products are where I spend a lot of my time; an unfamiliar problem is usually a reason to investigate.\n\nI build things that reduce the friction around doing the work: a versioned personal knowledge vault, context and handoff tools for longer-running work, and small automations that save future-me from repeating the same chore.\n\nPython is home. Books, astronomy, rain, journaling, chess, Minecraft and chemistry all have a place outside the editor.",
+  "about": "I like when a recurring problem becomes something I can build. That has taken me from client platforms and developer tools to operational software and cross-platform desktop applications.\n\nThrough ParaPixel DigiServices, which I co-founded, I have worked on client products reaching hundreds of thousands of users. The work spans social platforms, games, hospital systems, CRMs and custom applications: understand the workflow, build it and stay responsible after delivery.\n\nMy shipped work includes Klicky in Rust, safedump and codelines on PyPI, and muneer320 on npm. Klicky also reaches the desktop through Omarchy integration and package channels including signed APT, Homebrew, Scoop and Microsoft Store. Go powers RhinoBox, a team-built local file and JSON-routing prototype.\n\nBackend systems, useful products and reviewed upstream fixes are where I spend a lot of my time. Python is home; I also build with Rust, Go and TypeScript/JavaScript.\n\nBooks, astronomy, history, philosophy, rain, journaling, chess, Minecraft and random fun facts all have a place outside the editor.",
   "work": [
     {
       "name": "ParaPixel DigiServices",
@@ -733,32 +983,21 @@
       "description": "A MERN rebuild, backend modules, database improvements, Docker and CI/CD."
     },
     {
-      "name": "Ascent + Yugaantar",
-      "role": "Campus technical-team work",
-      "description": "Platforms for participant access, team records, submissions, QR entry and event administration.",
+      "name": "Ascent",
+      "role": "Campus technical-team work / March - May 2026",
+      "description": "Techfest operations for teams, registration, QR entry, submissions, volunteer workflows and leaderboards.",
       "url": "https://muneer320.tech/projects/ascent/"
-    }
-  ],
-  "systems": [
-    {
-      "name": "A memory I can inspect",
-      "building": "A versioned personal knowledge vault.",
-      "purpose": "Keep useful decisions, context and history somewhere I can trace and maintain."
     },
     {
-      "name": "Work that survives the session",
-      "building": "Context, event history and handoff tools.",
-      "purpose": "Carry longer-running work forward without starting from zero each time."
-    },
-    {
-      "name": "Fewer repeat chores",
-      "building": "Small automations and everyday workflow tools.",
-      "purpose": "Give future-me less housekeeping and more room to build."
+      "name": "Yugaantar",
+      "role": "Technical Team Core Member / completed November 2026",
+      "description": "Annual-fest platform covering participant accounts, submissions, staff/admin operations, entry passes and PlayerCam integration.",
+      "url": "https://yugaantar.org"
     }
   ],
   "story": [
     {
-      "when": "Around sixth standard",
+      "when": "Sixth standard",
       "title": "First programs",
       "detail": "Tutorials, documentation, trial and error. Curiosity came before a job title."
     },
@@ -768,14 +1007,24 @@
       "detail": "Co-founded a custom-software business. Real requirements, deadlines and responsibility after delivery."
     },
     {
+      "when": "August 2025",
+      "title": "Joined BITS Pilani",
+      "detail": "Began B.Sc. Computer Science, before joining Scaler in the same month."
+    },
+    {
+      "when": "August 2025",
+      "title": "Joined Scaler School of Technology",
+      "detail": "Began computer science at Scaler while continuing the BITS Pilani degree in parallel."
+    },
+    {
       "when": "Oct 2025 - Oct 2026",
       "title": "Contract engineering at Grabware",
       "detail": "Full-stack product work, backend modules, data and delivery."
     },
     {
-      "when": "July 2026",
-      "title": "Infrastructure for remembering",
-      "detail": "Knowledge, context and handoffs for work that outlives one session."
+      "when": "May 2026",
+      "title": "Ascent: event operations",
+      "detail": "Co-built the techfest platform across backend foundation, API/admin workflows, caching and leaderboard behavior."
     },
     {
       "when": "November 2026",
@@ -787,15 +1036,23 @@
     "Builds": "Software products / backend systems / developer tools",
     "ParaPixel": "Co-founder / client platforms and custom software",
     "Reach": "Hundreds of thousands of users across client products",
-    "Life infra": "Knowledge / continuity / everyday automation",
-    "Offscreen": "Books / astronomy / rain / journals / chess / Minecraft"
+    "Offscreen": "Books / astronomy / history / philosophy / rain / journals / chess / Minecraft",
+    "Shipped": "Klicky / safedump / codelines / muneer320 on npm"
   },
   "perspectives": {
     "Start here": "I like when a recurring problem becomes something I can build.",
     "For people": "Client platforms, developer tools and operational software. Through ParaPixel, I have worked on products reaching hundreds of thousands of users.",
     "The work": "Social platforms, games, hospital systems, CRMs and custom applications. Understand the workflow, build it, stay responsible after delivery.",
-    "For myself": "A versioned knowledge vault, context and handoff tools, and small automations that make everyday work easier.",
-    "In the code": "Backend systems, useful products and reviewed upstream fixes. Python is home; unfamiliar problems are a reason to investigate.",
-    "Elsewhere": "Books, astronomy, rain, journaling, chess, Minecraft and chemistry."
+    "Ascent": "Techfest operations: teams, QR entry, submissions, administration and leaderboards.",
+    "Yugaantar": "Annual-fest platform: participant accounts, submissions, staff operations and PlayerCam integration.",
+    "In the code": "Backend systems, useful products and reviewed upstream fixes. Python is home; I also build with Rust, Go and TypeScript/JavaScript.",
+    "Elsewhere": "Books, astronomy, history, philosophy, rain, journaling, chess, Minecraft and random fun facts."
+  },
+  "shipped": {
+    "Desktop": "Klicky / Rust / Linux, macOS and Windows 11",
+    "PyPI": "safedump for crash diagnostics / codelines for codebase reports",
+    "npm": "muneer320 / this interactive terminal portfolio",
+    "Omarchy": "Klicky Bar integration, alongside the other desktop controls",
+    "Channels": "PyPI / npm / signed APT / Homebrew / Scoop / Microsoft Store"
   }
 }

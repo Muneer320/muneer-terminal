@@ -4,6 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { profile, query, publicCommands } from '../lib/profile.mjs';
 import { render } from '../lib/render.mjs';
+import { puzzles } from '../lib/chess.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const commands = new Set(publicCommands);
@@ -20,18 +21,26 @@ export function handler() {
         res.writeHead(200, { 'Content-Type': 'application/octet-stream', 'Cache-Control': 'no-cache' }); res.end(req.method === 'HEAD' ? undefined : data); return;
       }
       let content;
+      let randomChess = false;
       let type = 'text/plain; charset=utf-8';
       if (pathname === '/profile.json') { content = JSON.stringify(profile, null, 2) + '\n'; type = 'application/json; charset=utf-8'; }
       else {
         const [part = 'card', arg] = pathname.slice(1).split('/');
         const command = part || 'card';
         if (!commands.has(command)) { res.writeHead(404); res.end('Not found. Try /help\n'); return; }
+        if (command === 'chess') {
+          const explicit = puzzles.some(p => p.id === arg);
+          const control = ['answer', 'reveal', 'reset', 'moves', 'new', 'next'].includes(arg);
+          if (arg && !explicit && !control) { res.writeHead(404); res.end('Unknown puzzle ID. Try /chess\n'); return; }
+          randomChess = !explicit;
+        }
         const width = Number(url.searchParams.get('width') || 76);
         if (!Number.isInteger(width) || width < 20 || width > 240) throw new Error('Width must be from 20 to 240.');
-        if (url.searchParams.get('format') === 'json') { content = JSON.stringify(query(command, arg ? [arg] : []), null, 2) + '\n'; type = 'application/json; charset=utf-8'; }
-        else content = render(command, arg ? [arg] : [], { width, color: url.searchParams.get('color') === 'always' });
+        const args = command === 'chess' ? [arg, ...url.searchParams.getAll('move')].filter(Boolean) : arg ? [arg] : [];
+        if (url.searchParams.get('format') === 'json') { content = JSON.stringify(query(command, args), null, 2) + '\n'; type = 'application/json; charset=utf-8'; }
+        else content = render(command, args, { width, color: url.searchParams.get('color') === 'always' });
       }
-      res.writeHead(200, { 'Content-Type': type, 'X-Content-Type-Options': 'nosniff', 'Cache-Control': 'public, max-age=300' });
+      res.writeHead(200, { 'Content-Type': type, 'X-Content-Type-Options': 'nosniff', 'Cache-Control': randomChess ? 'no-store' : 'public, max-age=300' });
       res.end(req.method === 'HEAD' ? undefined : content);
     } catch (error) {
       res.writeHead(error.code === 'ENOENT' ? 404 : 400, { 'Content-Type': 'text/plain; charset=utf-8' });

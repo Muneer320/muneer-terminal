@@ -21,7 +21,7 @@ pkgrel=1
 pkgdesc="Muneer Alam's terminal workbench: software, open source and life outside the editor"
 arch=('any')
 url='https://muneer320.tech'
-license=('MIT')
+license=('MIT' 'BSD-2-Clause' 'CC0-1.0')
 depends=('nodejs>=22')
 source=("${source}")
 sha256sums=('${checksum}')
@@ -30,13 +30,17 @@ package() {
   install -Dm755 "$srcdir/package/bin/muneer320.mjs" "$pkgdir/usr/lib/muneer320/bin/muneer320.mjs"
   # npm normalizes executable shebangs; makepkg must do that explicitly.
   sed -i '1s/\\r$//' "$pkgdir/usr/lib/muneer320/bin/muneer320.mjs"
-  for file in profile.mjs render.mjs; do
+  for file in profile.mjs render.mjs chess.mjs; do
     install -Dm644 "$srcdir/package/lib/$file" "$pkgdir/usr/lib/muneer320/lib/$file"
   done
+  install -Dm644 "$srcdir/package/lib/vendor/chess.js" "$pkgdir/usr/lib/muneer320/lib/vendor/chess.js"
+  install -Dm644 "$srcdir/package/lib/vendor/LICENSE.chess.js" "$pkgdir/usr/share/licenses/$pkgname/chess.js"
+  install -Dm644 "$srcdir/package/data/chess-puzzles.json" "$pkgdir/usr/lib/muneer320/data/chess-puzzles.json"
   install -Dm644 "$srcdir/package/data/profile.json" "$pkgdir/usr/lib/muneer320/data/profile.json"
   install -Dm644 "$srcdir/package/package.json" "$pkgdir/usr/lib/muneer320/package.json"
   install -Dm644 "$srcdir/package/LICENSE" "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
   install -Dm644 "$srcdir/package/README.md" "$pkgdir/usr/share/doc/$pkgname/README.md"
+  install -Dm644 "$srcdir/package/data/CHESS-PUZZLES.md" "$pkgdir/usr/share/doc/$pkgname/CHESS-PUZZLES.md"
   install -d "$pkgdir/usr/bin"
   ln -s /usr/lib/muneer320/bin/muneer320.mjs "$pkgdir/usr/bin/muneer320"
 }
