@@ -4,6 +4,8 @@
 
 A few doors into my world: software products, ParaPixel client work, life infrastructure, developer tools, open source, books, rain and a move on the chessboard.
 
+A framed, colour-coded terminal portfolio: an identity card, a project shelf, a personal timeline, client-work and life-infrastructure panels, and a few offscreen detours. It adapts to narrow terminals and keeps the same structure without colour.
+
 The same curated profile powers an offline Node CLI, text/JSON HTTP responses, a clonable Git content export and an Arch package. No runtime dependencies, telemetry, remote joke APIs, machine scans or install hooks.
 
 ## Explore locally
@@ -13,6 +15,9 @@ Requires Node.js 22 or newer. Git is required only to build the Git export.
 ```sh
 node bin/muneer320.mjs
 node bin/muneer320.mjs projects
+node bin/muneer320.mjs work
+node bin/muneer320.mjs systems
+node bin/muneer320.mjs story
 node bin/muneer320.mjs project safedump
 node bin/muneer320.mjs oss
 node bin/muneer320.mjs offscreen
@@ -21,7 +26,9 @@ node bin/muneer320.mjs chess
 node bin/muneer320.mjs --help
 ```
 
-In a terminal, the default card opens a small interactive prompt. Use `--static` for a single card, `--json` for structured output, `--width=40` for narrow output, and `--no-color` or `NO_COLOR=1` for plain text. Piped output exits immediately. Interactive commands read profile data; they do not execute shell commands or launch apps.
+In a terminal, the default card opens an interactive prompt. Tab completes commands and project names; Up recalls earlier commands. `home` returns to the card, `help` shows the grouped command map, and `exit` or Ctrl+C leaves. `links` shows public URLs and `mail` displays the email address and mailto link. Links use the full panel width before wrapping; in very narrow terminals, add `--json` for unwrapped, copyable addresses. Click support depends on your terminal.
+
+Use `--static` for a single card, `--json` for structured output, `--width=40` for narrow output, and `--no-color` or `NO_COLOR=1` for plain text. Piped output exits immediately. Interactive commands read profile data; they do not execute shell commands or launch apps. Aliases: `whoami` for `about`, `contact` for `links`, and `q` for `exit`.
 
 Two small detours make this a personal corner rather than only a resume: an ASCII rain sketch, and a mate-in-one chess position with `chess answer` to reveal the finish. Both work offline.
 
@@ -30,6 +37,10 @@ Two small detours make this a personal corner rather than only a resume: an ASCI
 ```sh
 npx muneer320
 npx muneer320 about
+npx muneer320 work
+npx muneer320 systems
+npx muneer320 project klicky
+npx muneer320 mail
 npx muneer320 offscreen
 npx muneer320 oss
 ```
@@ -40,7 +51,7 @@ The actual package can be built and run locally:
 
 ```sh
 node scripts/arch.mjs
-npx --yes --offline --package ./dist/muneer320-0.1.2.tgz -- muneer320 --static
+npx --yes --offline --package ./dist/muneer320-0.2.0.tgz -- muneer320 --static
 ```
 
 The packed npm distribution includes only the CLI, renderer, public data, package metadata, README and license. It works offline after installation.
@@ -80,7 +91,7 @@ The server binds to loopback by default. Text is plain UTF-8, with optional `?co
 node scripts/arch.mjs
 cd dist
 makepkg -s
-sudo pacman -U ./muneer320-0.1.2-1-any.pkg.tar.zst
+sudo pacman -U ./muneer320-0.2.0-1-any.pkg.tar.zst
 pacman -Qi muneer320
 muneer320
 ```

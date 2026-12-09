@@ -2,11 +2,11 @@ import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { profile, query } from '../lib/profile.mjs';
+import { profile, query, publicCommands } from '../lib/profile.mjs';
 import { render } from '../lib/render.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const commands = new Set(['card', 'help', 'about', 'projects', 'project', 'oss', 'now', 'offscreen', 'rain', 'chess', 'stack', 'links', 'package']);
+const commands = new Set(publicCommands);
 export function handler() {
   return async (req, res) => {
     if (!['GET', 'HEAD'].includes(req.method)) { res.writeHead(405, { Allow: 'GET, HEAD' }); res.end(); return; }

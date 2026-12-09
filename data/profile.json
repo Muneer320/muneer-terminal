@@ -23,6 +23,7 @@
     "summary": "A book to disappear into, rain in the background, and usually more thoughts than fit in a short note.",
     "details": {
       "Reading": "Artemis Fowl, Harry Potter, other genres, and the pleasure of disappearing into a story.",
+      "Astronomy": "Stars, galaxies, nebulae and black holes: plenty of room for questions.",
       "Rain": "Good company for a book, a long thought, or an evening with no particular plan.",
       "Writing": "Some thoughts need a paragraph. Others apparently need an entire journal.",
       "Play": "Chess for the next move. Minecraft for the next thing to build.",
@@ -711,5 +712,90 @@
       }
     ]
   },
-  "about": "I like when a recurring problem becomes something I can build. That has taken me from client platforms and developer tools to operational software and the systems I use to carry knowledge, context and everyday workflows forward.\n\nThrough ParaPixel DigiServices, which I co-founded, I’ve worked on client products reaching hundreds of thousands of users. The work spans social platforms, games, hospital systems, CRMs and custom applications. It means understanding the workflow, building the product, and staying responsible after delivery.\n\nSome of my work lives in my own repositories. Some ends up upstream in software other people depend on. Backend systems, developer tools and useful products are where I spend a lot of my time; an unfamiliar problem is usually a reason to investigate.\n\nI build things that reduce the friction around doing the work: a versioned personal knowledge vault, context and handoff tools for longer-running work, and small automations that save future-me from repeating the same chore.\n\nPython is home. Books, astronomy, rain, journaling, chess, Minecraft and chemistry all have a place outside the editor."
+  "about": "I like when a recurring problem becomes something I can build. That has taken me from client platforms and developer tools to operational software and the systems I use to carry knowledge, context and everyday workflows forward.\n\nThrough ParaPixel DigiServices, which I co-founded, I’ve worked on client products reaching hundreds of thousands of users. The work spans social platforms, games, hospital systems, CRMs and custom applications. It means understanding the workflow, building the product, and staying responsible after delivery.\n\nSome of my work lives in my own repositories. Some ends up upstream in software other people depend on. Backend systems, developer tools and useful products are where I spend a lot of my time; an unfamiliar problem is usually a reason to investigate.\n\nI build things that reduce the friction around doing the work: a versioned personal knowledge vault, context and handoff tools for longer-running work, and small automations that save future-me from repeating the same chore.\n\nPython is home. Books, astronomy, rain, journaling, chess, Minecraft and chemistry all have a place outside the editor.",
+  "work": [
+    {
+      "name": "ParaPixel DigiServices",
+      "role": "Co-founder / client software",
+      "description": "Client platforms and custom applications, from the workflow to delivery and what comes after.",
+      "areas": [
+        "Social platforms and games",
+        "Hospital systems and CRMs",
+        "Custom web applications"
+      ],
+      "reach": "Hundreds of thousands of users across client products.",
+      "ownership": "Requirements, implementation, final QA, deployments and handoff.",
+      "url": "https://muneer320.tech/about/"
+    },
+    {
+      "name": "Grabware",
+      "role": "Contract Full Stack Developer / Oct 2025 - Oct 2026",
+      "description": "A MERN rebuild, backend modules, database improvements, Docker and CI/CD."
+    },
+    {
+      "name": "Ascent + Yugaantar",
+      "role": "Campus technical-team work",
+      "description": "Platforms for participant access, team records, submissions, QR entry and event administration.",
+      "url": "https://muneer320.tech/projects/ascent/"
+    }
+  ],
+  "systems": [
+    {
+      "name": "A memory I can inspect",
+      "building": "A versioned personal knowledge vault.",
+      "purpose": "Keep useful decisions, context and history somewhere I can trace and maintain."
+    },
+    {
+      "name": "Work that survives the session",
+      "building": "Context, event history and handoff tools.",
+      "purpose": "Carry longer-running work forward without starting from zero each time."
+    },
+    {
+      "name": "Fewer repeat chores",
+      "building": "Small automations and everyday workflow tools.",
+      "purpose": "Give future-me less housekeeping and more room to build."
+    }
+  ],
+  "story": [
+    {
+      "when": "Around sixth standard",
+      "title": "First programs",
+      "detail": "Tutorials, documentation, trial and error. Curiosity came before a job title."
+    },
+    {
+      "when": "April 2025",
+      "title": "ParaPixel, from a hostel room",
+      "detail": "Co-founded a custom-software business. Real requirements, deadlines and responsibility after delivery."
+    },
+    {
+      "when": "Oct 2025 - Oct 2026",
+      "title": "Contract engineering at Grabware",
+      "detail": "Full-stack product work, backend modules, data and delivery."
+    },
+    {
+      "when": "July 2026",
+      "title": "Infrastructure for remembering",
+      "detail": "Knowledge, context and handoffs for work that outlives one session."
+    },
+    {
+      "when": "November 2026",
+      "title": "Yugaantar, beyond the landing page",
+      "detail": "Technical-team work across participant access, records, submissions and staff workflows."
+    }
+  ],
+  "identity": {
+    "Builds": "Software products / backend systems / developer tools",
+    "ParaPixel": "Co-founder / client platforms and custom software",
+    "Reach": "Hundreds of thousands of users across client products",
+    "Life infra": "Knowledge / continuity / everyday automation",
+    "Offscreen": "Books / astronomy / rain / journals / chess / Minecraft"
+  },
+  "perspectives": {
+    "Start here": "I like when a recurring problem becomes something I can build.",
+    "For people": "Client platforms, developer tools and operational software. Through ParaPixel, I have worked on products reaching hundreds of thousands of users.",
+    "The work": "Social platforms, games, hospital systems, CRMs and custom applications. Understand the workflow, build it, stay responsible after delivery.",
+    "For myself": "A versioned knowledge vault, context and handoff tools, and small automations that make everyday work easier.",
+    "In the code": "Backend systems, useful products and reviewed upstream fixes. Python is home; unfamiliar problems are a reason to investigate.",
+    "Elsewhere": "Books, astronomy, rain, journaling, chess, Minecraft and chemistry."
+  }
 }

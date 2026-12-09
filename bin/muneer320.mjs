@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 import { createInterface } from 'node:readline/promises';
 import { stdin, stdout, stderr } from 'node:process';
-import { query, pkg } from '../lib/profile.mjs';
+import { query, pkg, profile, publicCommands } from '../lib/profile.mjs';
 import { render } from '../lib/render.mjs';
 
 // The card makes no network requests, scans no machine information and opens no apps.
@@ -27,13 +27,14 @@ try {
   output(command, positional.slice(1));
   interactive ||= command === 'card' && Boolean(stdin.isTTY && stdout.isTTY) && !machine && !forceStatic;
   if (interactive && stdin.isTTY && stdout.isTTY) {
-    stdout.write('A few doors into my world. Type help and pick one.\n');
-    const rl = createInterface({ input: stdin, output: stdout });
+    const choices = [...publicCommands, 'exit', ...profile.projects.map(p => `project ${p.id}`)];
+    const completer = input => [choices.filter(choice => choice.startsWith(input)), input];
+    const rl = createInterface({ input: stdin, output: stdout, completer });
     rl.on('SIGINT', () => rl.close());
     try {
       while (!rl.closed) {
         let input;
-        try { input = await rl.question(color ? '\x1b[36mmuneer /\x1b[0m ' : 'muneer / '); } catch { break; }
+        try { input = await rl.question(color ? '\x1b[1;32mmuneer ~ >\x1b[0m ' : 'muneer ~ > '); } catch { break; }
         const words = input.trim().split(/\s+/);
         if (!words[0]) continue;
         if (['exit', 'quit', 'q'].includes(words[0])) break;
